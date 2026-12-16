@@ -1,0 +1,125 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101827;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: #1e293b;
+    width: 380px;
+    max-width: 100%;
+    padding: 30px;
+    margin: 80px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* INPUT FIELDS */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background: #101827;
+    color: white;
+    outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #38bdf8;
+}
+
+/* BUTTONS */
+button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+/* DASHBOARD CARDS */
+.card, .post, .welcome {
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* LINKS */
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ERROR MESSAGES */
+.error {
+    color: #f87171;
+    margin: 10px 0;
+}
+
+/* DELETE BUTTON */
+.delete {
+    background: #dc2626;
+}
+
+.delete:hover {
+    background: #991b1b;
+}
+
+/* TEXTAREA */
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* MUTED TEXT */
+.muted {
+    color: #94a3b8;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .login-box {
+        margin: 40px auto;
+        padding: 20px;
+    }
+}
